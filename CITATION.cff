@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite the paper listed under preferred-citation."
 title: "ACEPnet"
 authors:
   - family-names: Rashid
@@ -10,3 +10,20 @@ license: CC-BY-4.0
 repository-code: "https://github.com/mahinur-rashid/ACEPnet"
 date-released: "2025-09-01"
 version: "1.0.0"
+preferred-citation:
+  type: article
+  title: "ACEPnet: An Enhanced CNN-Attention Framework for Predicting National Per Capita Electricity Consumption Using Nightlight Satellite Imagery and Geo-Demographic Data"
+  authors:
+    - family-names: Rashid
+      given-names: Mahinur
+    - family-names: Adnan
+      given-names: Kazi Iftekharul
+    - family-names: Rabbi
+      given-names: Rawhatur
+    - family-names: Zereen
+      given-names: Aniqua Nusrat
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  year: 2026
+  status: advance-online
+  doi: "10.1109/TGRS.2026.3766081"
+  url: "https://doi.org/10.1109/TGRS.2026.3766081"
