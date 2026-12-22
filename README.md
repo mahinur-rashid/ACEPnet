@@ -2,6 +2,8 @@
 
 A web application of ACEPnet that predicts energy consumption based on nighttime satellite imagery and regional statistics.
 
+This repository accompanies the paper **[ACEPnet: An Enhanced CNN-Attention Framework for Predicting National Per Capita Electricity Consumption Using Nightlight Satellite Imagery and Geo-Demographic Data](https://doi.org/10.1109/TGRS.2026.3766081)**, published in *IEEE Transactions on Geoscience and Remote Sensing* (2026).
+
 ## Overview
 
 This application uses a deep learning model to predict energy consumption per capita by analyzing nighttime satellite imagery along with population and area data. The model combines CNN-based image processing with demographic features to make accurate predictions.
@@ -13,9 +15,21 @@ You are free to share and adapt the material for any purpose, even commercially,
 
 ## Citation
 
-If you use this software, please cite:
+If you use this software, please cite our paper:
 
-Mahinur Rashid, Kazi Iftekharul Adnan. "https://github.com/mahinur-rashid/ACEPnet". 2025.  
+M. Rashid, K. I. Adnan, R. Rabbi, and A. N. Zereen, "ACEPnet: An Enhanced CNN-Attention Framework for Predicting National Per Capita Electricity Consumption Using Nightlight Satellite Imagery and Geo-Demographic Data," *IEEE Transactions on Geoscience and Remote Sensing*, 2026, early access, doi: [10.1109/TGRS.2026.3766081](https://doi.org/10.1109/TGRS.2026.3766081).
+
+```bibtex
+@ARTICLE{11860109,
+  author={Rashid, Mahinur and Adnan, Kazi Iftekharul and Rabbi, Rawhatur and Zereen, Aniqua Nusrat},
+  journal={IEEE Transactions on Geoscience and Remote Sensing},
+  title={{ACEPnet}: An Enhanced {CNN}-Attention Framework for Predicting National Per Capita Electricity Consumption Using Nightlight Satellite Imagery and Geo-Demographic Data},
+  year={2026},
+  note={Early Access},
+  doi={10.1109/TGRS.2026.3766081}
+}
+```
+
 See [CITATION.cff](./CITATION.cff) for citation metadata.
 
 ## Model Architecture
